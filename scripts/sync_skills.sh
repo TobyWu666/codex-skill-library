@@ -49,6 +49,8 @@ is_third_party_skill() {
   name="$(basename "$path")"
   [[ -f "$path/SKILL.md" ]] || return 1
   [[ "$name" != .* ]] || return 1
+  [[ "$name" != "doc" ]] || return 1
+  [[ "$name" != "pdf" ]] || return 1
   [[ "$name" != "codex-primary-runtime" ]] || return 1
 }
 
